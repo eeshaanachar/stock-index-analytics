@@ -1,0 +1,8 @@
+# Data files
+*.csv
+
+# OS
+.DS_Store
+
+# Python environment
+env/
